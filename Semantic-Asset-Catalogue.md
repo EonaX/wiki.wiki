@@ -1,0 +1,1 @@
+A semantic asset catalogue/registry is a infrastructure where metadata about semantic assets are documented and retrieved, whereas the semantic assets themselves are located elsewhere.
