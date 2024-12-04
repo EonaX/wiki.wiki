@@ -1,0 +1,1 @@
+A Core Vocabulary is a set of Core Concept, represented in a particular representation language, such as an RDF or XML schema.
